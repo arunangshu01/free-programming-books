@@ -844,6 +844,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/) - Chris James
 * [Learning Go](https://miek.nl/go/) (CC BY-NC-SA)
 * [Let's learn Go!](http://go-book.readthedocs.io/en/latest/) (CC BY-NC-SA)
+* [Networking with Go, Made Easy](https://sazardev.github.io/networking-with-go/) - Omar Flores Salazar (HTML, PDF, EPUB) (CC BY-NC 4.0)
 * [Practical Cryptography With Go](https://leanpub.com/gocrypto/read) - Kyle Isom (HTML)
 * [Practical Go Lessons](https://www.practical-go-lessons.com) - Maximilien Andile
 * [Practical Go: Real world advice for writing maintainable Go programs](https://dave.cheney.net/practical-go/presentations/qcon-china.html) - Dave Cheney (HTML)
@@ -1526,6 +1527,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Linux Appliance Design: A Hands-On Guide to Building Linux Appliances](http://librta.org/book.html) - Bob Smith, John Hardin, Graham Phillips, Bill Pierce (PDF, EPUB, MOBI)
 * [Linux commands Notes for Professionals](https://goalkicker.com/LinuxBook/) - Compiled from StackOverflow documentation (PDF)
 * [Linux Device Drivers, Third Edition](http://lwn.net/Kernel/LDD3/) - Jonathan Corbet, Alessandro Rubini, Greg Kroah-Hartman
+* [Linux, DevOps and SRE](https://github.com/ervinmckeats/linux-and-devops) - Ervin McKeats
 * [Linux Essentials](https://learning.lpi.org/en/learning-materials/010-160/) - Linux Professional Institute (PDF)
 * [Linux From Scratch](https://www.linuxfromscratch.org/lfs/view/stable/) - Gerard Beekmans, Bruce Dubbs, Ken Moffat, Pierre Labastie, et al.
 * [Linux Fundamentals](http://linux-training.be/linuxfun.pdf) - Paul Cobbaut (PDF)
@@ -1852,6 +1854,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Essential PHP](https://www.programming-books.io/essential/php/) - Krzysztof Kowalczyk, StackOverflow Contributors
 * [PHP 5 Power Programming](http://www.informit.com/content/images/013147149X/downloads/013147149X_book.pdf) (PDF)
 * [PHP Apprentice](https://phpapprentice.com) - Andrew Davis *( :construction: in process)*
+* [PHP Basics: Free Beginner Course With a Blog Project](https://codewithphp.com/series/php-basics/) - Code with PHP (HTML)
 * [PHP Best Practices](https://phpbestpractices.org)
 * [PHP Documentor - Documentation](https://docs.phpdoc.org) - phpdoc.org
 * [PHP Handbook](https://thevalleyofcode.com/php/) - Flavio Copes (HTML, PDF)
@@ -2026,6 +2029,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Full Stack Python](https://www.fullstackpython.com) - Matt Makai
 * [Functional Programming in Python](https://www.oreilly.com/ideas/functional-programming-in-python) - David Mertz  
 * [Fundamentals of  Python Programming](https://web.archive.org/web/20191005170430/http://python.cs.southern.edu/pythonbook/pythonbook.pdf) - Richard L. Halterman (PDF) *( :construction: in process)*
+* [Geocomputation with Python](https://py.geocompx.org) - Michael Dorman, Anita Graser, Jakub Nowosad, Robin Lovelace (HTML) (CC BY-NC-SA)
 * [Geographic Data Science with Python](https://geographicdata.science/book/) - Sergio Rey, Dani Arribas-Bel, Levi John Wolf (HTML)
 * [Google's Python Class](https://developers.google.com/edu/python/) (2.4 - 2.x)
 * [Google's Python Style Guide](https://google.github.io/styleguide/pyguide.html)
@@ -2086,6 +2090,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Python 3 Official Documentation](https://docs.python.org/3/download.html) (PDF, EPUB, HTML, TEXT) (3.x)
 * [Python 3 Patterns, Recipes, and Idioms](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/) - Bruce Eckel & Friends
 * [Python 3 Tutorial](https://github.com/Akuli/python-tutorial)
+* [Python Courses](https://holdenweb.com/pybooks/) - Steve Holden (HTML) (CC BY-SA)
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook) - Jake VanderPlas (HTML, Jupyter Notebooks)
 * [Python for Astronomers](https://prappleizer.github.io/textbook.pdf) - Imad Pasha, Christopher Agostino (PDF)
 * [Python for Data Analysis](https://wesmckinney.com/book/) - Wes McKinney
@@ -2098,6 +2103,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Python in Education](https://www.oreilly.com/ideas/python-in-education) - Nicholas Tollervey
 * [Python in Hydrology](http://www.greenteapress.com/pythonhydro/pythonhydro.html) - Sat Kumar Tomer
 * [Python Koans](https://github.com/gregmalcolm/python_koans) (2.7 or 3.x)
+* [Python Like You Mean It](https://www.pythonlikeyoumeanit.com) - Ryan Soklaski (HTML)
 * [Python Machine Learning By Example](https://www.packtpub.com/free-ebooks/python-machine-learning-example) - Yuxi (Hayden) Liu (Packt account *required*)
 * [Python Module of the Week](https://pymotw.com/3/) (3.x)
     * [Python Module of the Week](https://pymotw.com/2/) (2.x)
@@ -2297,7 +2303,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 ### Raspberry Pi
 
-* [Raspberry Pi Beginner's Guide 4th Edition](https://magpi.raspberrypi.com/books/beginners-guide-4th-ed) - The MagPi magazine (PDF)
+* [Raspberry Pi Beginner's Guide 4th Edition](https://web.archive.org/web/20230319151500/https://magpi.raspberrypi.com/books/beginners-guide-4th-ed) - The MagPi magazine (PDF) *( :card_file_box: archived)*
 * [Raspberry Pi: Measure, Record, Explore](https://leanpub.com/RPiMRE/read) - Malcolm Maclean (HTML)
 * [Raspberry Pi Users Guide (2012)](http://www.cs.unca.edu/~bruce/Fall14/360/RPiUsersGuide.pdf) - Eben Upton (PDF)
 * [The Official Raspberry Pi Handbook 2023](https://magpi.raspberrypi.com/books/handbook-2023) - The MagPi magazine (PDF)
@@ -2411,6 +2417,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [The Rustc Book](https://doc.rust-lang.org/rustc) (HTML)
 * [The Rustonomicon](https://doc.rust-lang.org/nomicon) (HTML)
 * [Why Rust?](https://www.oreilly.com/content/why-rust) (HTML)
+* [Zero to Beginner Rust](https://dogukancengiz.com/assets/Zero-to-Beginner-Rust.pdf) - Muhammed Doğukan Cengiz (PDF)
 
 
 ### Sage
